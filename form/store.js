@@ -23,10 +23,8 @@ export function archiveProjects(projectId) {
     const [proj] = projects.splice(idx, 1);
     archivedProjects.push(proj);
   }
-  return [...archivedProjects]; // optional, but fine
 }
 
-// getter: read archive list
 export function getArchivedProjects() {
   return [...archivedProjects];
 }
